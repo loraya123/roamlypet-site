@@ -1,0 +1,18 @@
+.rp-static-header { background: #fff; border-bottom: 1px solid #eee5e9; position: relative; z-index: 10; }
+.rp-static-header-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem 2rem; max-width: 1240px; margin: auto; padding: .75rem 1.25rem; }
+.rp-static-brand { display: inline-flex; align-items: center; font-size: 1.45rem; font-weight: 700; white-space: nowrap; }
+.rp-static-brand img { width: 190px; max-width: 52vw; height: auto; }
+.rp-static-header ul { list-style: none; margin: 0; padding: 0; }
+.rp-static-header nav > ul { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1rem; }
+.rp-static-header a, .rp-static-header summary { color: #332a31; }
+.rp-static-header nav a, .rp-static-header summary { display: block; padding: .4rem 0; font-size: .95rem; }
+.rp-static-header summary { display: list-item; cursor: pointer; }
+.rp-static-header details { position: relative; }
+.rp-static-header details ul { position: absolute; top: 100%; left: 0; width: max-content; max-width: min(18rem, 75vw); background: white; border: 1px solid #eee5e9; border-radius: .35rem; box-shadow: 0 4px 16px #332a3124; padding: .4rem .85rem; }
+.rp-static-header a:hover, .rp-static-header summary:hover { color: #815371; }
+.rp-static-header :focus-visible { outline: 2px solid #815371; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .rp-static-header-inner { flex-direction: column; align-items: flex-start; gap: .4rem; }
+  .rp-static-header nav > ul { gap: .15rem .8rem; }
+  .rp-static-header nav a, .rp-static-header summary { padding: .35rem 0; }
+}
